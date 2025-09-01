@@ -56,16 +56,19 @@ END
 #### Output Table
 
 | MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
-| ----------------------- | ------------------------ |
-|                         |                          |
-
+|------------------------ | ------------------------ |
+|  1200: 12               |  1204: 24                |
+|  1201: 34               |  1205: 68                |
+|  1202: 12               |  1205: 00                |
+|  1203: 34               |  1207: c4                |
 #### Manual Calculations
 
-(Add your calculation here)
+![WhatsApp Image 2025-09-01 at 21 58 40_62484a5c](https://github.com/user-attachments/assets/fd4e907a-47d6-4c3e-9d44-5a6d889428ad)
 
----
 
 ## OUTPUT IMAGE FROM MASM SOFTWARE
+<img width="635" height="437" alt="Screenshot 2025-09-01 213803" src="https://github.com/user-attachments/assets/80f81987-6eee-4136-86e4-ac8a6c266ef4" />
+
 
 ## 2. SUBTRACTION
 
@@ -83,23 +86,43 @@ END
 
 
 #### Program
-
+```asm
+CODE SEGMENT
+ASSUME CS: CODE, DS: CODE
+ORG 1000H
+MOV SI,1200H
+MOV CL,00H
+MOV AX,[SI]
+MOV BX,[SI+02H]
+SUB AX,BX
+JNC L1
+INC CL
+L1:
+MOV [SI+04H],AX
+MOV [SI+06H],CL
+MOV AH,4CH
+INT 21H
+CODE ENDS
+END
+```
 
 
 #### Output Table
 
 | MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
 | ----------------------- | ------------------------ |
-|                         |                          |
-
+|  1200: 12               | 1204: 00                 |
+|  1201: 34               | 1205: 00                 |
+|  1202: 12               | 1206: 00                 |
+|  1203: 34               | 1207: c4                 |
 #### Manual Calculations
+![WhatsApp Image 2025-09-01 at 22 10 53_13296ff8](https://github.com/user-attachments/assets/3cba2fd7-ab04-411a-9707-f61f059d4738)
 
-(Add your calculation here)
-
----
 
 
 ## OUTPUT SCREEN FROM MASM SOFTWARE
+<img width="637" height="403" alt="image" src="https://github.com/user-attachments/assets/e75b6e1d-9058-413e-ae72-69f5a75dc0af" />
+
 
 ## 3. MULTIPLICATION
 
@@ -139,15 +162,18 @@ END
 
 | MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
 | ----------------------- | ------------------------ |
-|                         |                          |
-
+|   1200: 12              |  1204: 44                |
+|   1201: 34              |  1205: 51                |
+|   1202: 12              |  1206: 97                |
+|   1203: 34              |  1207: 0A                |
 #### Manual Calculations
 
-(Add your calculation here)
+![WhatsApp Image 2025-09-01 at 22 32 31_1a9349d7](https://github.com/user-attachments/assets/63187f81-64e3-4267-a9e2-87112c6f2f30)
 
----
 
 ## OUTPUT SCREEN FROM MASM SOFTWARE
+<img width="641" height="391" alt="image" src="https://github.com/user-attachments/assets/b299b0b5-1160-486c-b4b7-781e5128f7e7" />
+
 
 ## 4. DIVISION
 
@@ -184,14 +210,17 @@ END
 
 | MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
 | ----------------------- | ------------------------ |
-|                         |                          |
+|   1200: 12              |  1204: 01                |
+|   1201: 34              |  1205: 00                |
+|   1202: 12              |  1206: 00                |
+|   1203: 34              |  1207: 00                |
 
 #### Manual Calculations
+![WhatsApp Image 2025-09-01 at 22 44 36_012ec3c2](https://github.com/user-attachments/assets/6072dabd-bd55-48a5-bd99-2f47c46dca6b)
 
-(Add your calculation here)
 
----
 ## OUTPUT FROM MASM SOFTWARE
+<img width="637" height="394" alt="image" src="https://github.com/user-attachments/assets/67ec545d-a654-49fe-b909-5973f781197a" />
 
 
 
