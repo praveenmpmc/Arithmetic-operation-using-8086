@@ -57,9 +57,10 @@ END
 
 | MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
 | ----------------------- | ------------------------ |
-|                         |                          |
+|![addition](https://github.com/user-attachments/assets/66f9d69b-377b-449a-84cd-b56fa692e50c) | ![addition output](https://github.com/user-attachments/assets/b3ca20cc-19d0-46e9-ad61-82a9646940ef) |
 
-#### Manual Calculations
+|![calculation](https://github.com/user-attachments/assets/06a345b8-03b4-4303-b693-806644280db6)|
+
 
 (Add your calculation here)
 
@@ -90,11 +91,12 @@ END
 
 | MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
 | ----------------------- | ------------------------ |
-|                         |                          |
+|      ![WhatsApp Image 2025-09-01 at 21 08 50_556c6e9f](https://github.com/user-attachments/assets/2bb9a944-fe47-4be3-b02a-f839c0529179)| ![WhatsApp Image 2025-09-01 at 21 11 05_c055022a](https://github.com/user-attachments/assets/f5f6195e-5986-481e-be20-007f67865967)|
 
 #### Manual Calculations
 
-(Add your calculation here)
+|![WhatsApp Image 2025-09-01 at 21 29 05_4548f758](https://github.com/user-attachments/assets/f287255d-b5f4-43f4-9235-3feebe741a65)|
+
 
 ---
 
@@ -139,11 +141,12 @@ END
 
 | MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
 | ----------------------- | ------------------------ |
-|                         |                          |
+|      ![WhatsApp Image 2025-09-01 at 21 19 30_2db2a47b](https://github.com/user-attachments/assets/12686ed5-0fed-41e4-9a6d-b51532e186fb)|    ![WhatsApp Image 2025-09-01 at 21 20 29_cbdbd8dd](https://github.com/user-attachments/assets/134316c6-88e5-4e28-99c5-f10ddf806d07) |
+
+
 
 #### Manual Calculations
-
-(Add your calculation here)
+|![WhatsApp Image 2025-09-01 at 21 29 06_59978c31](https://github.com/user-attachments/assets/bf09e484-b5ca-4608-b7ab-4c5e0c4638ea)|
 
 ---
 
@@ -184,11 +187,12 @@ END
 
 | MEMORY LOCATION (INPUT) | MEMORY LOCATION (OUTPUT) |
 | ----------------------- | ------------------------ |
-|                         |                          |
+|              ![WhatsApp Image 2025-09-01 at 21 12 46_6db0f803](https://github.com/user-attachments/assets/01715ca6-d16b-4c08-935c-bae7b604d31e) |       ![WhatsApp Image 2025-09-01 at 21 17 56_6b0b25da](https://github.com/user-attachments/assets/efce1582-ba64-4d36-975e-a2a05add82c1) |
 
 #### Manual Calculations
 
-(Add your calculation here)
+|![WhatsApp Image 2025-09-01 at 21 29 06_82d8d7d7](https://github.com/user-attachments/assets/54d50a74-5693-4526-aaaf-1bcccbfffb44)|
+
 
 ---
 ## OUTPUT FROM MASM SOFTWARE
